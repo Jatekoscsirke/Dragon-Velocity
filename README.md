@@ -15,7 +15,7 @@ Dragon Velocity is a client-side Minecraft mod that enhances dragon flight with 
 
 ## Requirements
 
-Minecraft 1.21.1
-NeoForge
-Book of Dragons 1.4.2
-Fauna Engine 1.3
+-Minecraft 1.21.1
+-NeoForge
+-Book of Dragons 1.4.2
+-Fauna Engine 1.3
