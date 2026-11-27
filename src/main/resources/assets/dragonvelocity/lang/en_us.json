@@ -1,0 +1,19 @@
+{
+  "dragonvelocity.configuration.title": "Dragon Velocity Settings",
+  "dragonvelocity.configuration.section.dragonvelocity.client.toml": "Client settings",
+  "dragonvelocity.configuration.section.dragonvelocity.client.toml.title": "Dragon Velocity Settings",
+  "dragonvelocity.configuration.enabled": "Enable Dragon Velocity",
+  "dragonvelocity.configuration.testMode": "Test mode (force normal blur)",
+  "dragonvelocity.configuration.debugHud": "Show debug HUD",
+  "dragonvelocity.configuration.blurStrength": "Normal maximum blur strength",
+  "dragonvelocity.configuration.centerRadius": "Normal sharp center radius",
+  "dragonvelocity.configuration.minSpeed": "Normal minimum speed (b/s)",
+  "dragonvelocity.configuration.maxSpeed": "Normal maximum speed (b/s)",
+  "dragonvelocity.configuration.curveExponent": "Normal intensity exponent",
+  "dragonvelocity.configuration.extremeSpeedEnabled": "Enable extreme-speed effect",
+  "dragonvelocity.configuration.extremeSpeedThreshold": "Extreme start speed (b/s)",
+  "dragonvelocity.configuration.extremeSpeedMaximum": "Extreme maximum speed (b/s)",
+  "dragonvelocity.configuration.extremeBlurBoost": "Additional extreme blur strength",
+  "dragonvelocity.configuration.extremeCurveExponent": "Extreme intensity exponent",
+  "dragonvelocity.configuration.extremeCenterRadius": "Extreme sharp center radius"
+}

@@ -1,0 +1,39 @@
+{
+  "vertex": "dragonvelocity:radial_blur",
+  "fragment": "dragonvelocity:radial_blur",
+  "attributes": [
+    "Position",
+    "UV0"
+  ],
+  "samplers": [
+    {
+      "name": "Sampler0"
+    }
+  ],
+  "uniforms": [
+    {
+      "name": "BlurStrength",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.035
+      ]
+    },
+    {
+      "name": "CenterRadius",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.35
+      ]
+    },
+    {
+      "name": "ExtremeIntensity",
+      "type": "float",
+      "count": 1,
+      "values": [
+        0.0
+      ]
+    }
+  ]
+}
